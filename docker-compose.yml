@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  restart-bot:
+    image: hieund18/restart-histest:0.0.1
+    container_name: restart-histest
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data   # thư mục lưu authorized_users.json
